@@ -1,0 +1,9 @@
+node_modules/
+.pdf-build/
+
+scripts/
+styles/
+templates/
+package-lock.json
+package.json
+tsconfig.json
